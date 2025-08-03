@@ -1,0 +1,5 @@
+The Score Of Player 1 is:0
+The Score Of Player 2 is:0
+The Score Of Player 3 is:0
+The Score Of Player 4 is:0
+The Person who wins the game is Player: 2
